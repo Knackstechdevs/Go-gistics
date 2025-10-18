@@ -1,0 +1,96 @@
+.Service {
+    margin: 70px 0px;
+    padding: 30px;
+    background-color: #121212;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+}
+
+.Service-text {
+    width: 100%;
+    color: #fff;
+    width: 100%;
+
+}
+
+.Service-text h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.Service-text p {
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.Service .Steps {
+    display: flex;
+    gap: 50px;
+    align-items: start;
+}
+
+.Step .icon {
+    width: 40px;
+    height: 40px;
+    background: orangered;
+    border-radius: 50%;
+    padding: 8px;
+    margin: 30px;
+    justify-content: space-around;
+}
+
+.Step h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.Step p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #fff;
+}
+
+.Service img {
+    border-radius: 16px;
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .Service {
+    margin: 30px 0px;
+    padding: 20px;
+    gap: 30px;
+    }
+    .Service-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    }
+    .Service-text p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    }
+    .Step .icon {
+    padding: 8px;
+    margin: 20px;
+    }
+    .Step h3 {
+    font-size: 1rem;
+    }
+
+    .Step p {
+    font-size: 0.8rem;
+    }
+}

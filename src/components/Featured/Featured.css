@@ -1,0 +1,39 @@
+.featured {
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.featured-left, .featured-right {
+    width: 460px;
+    align-self: center;
+}
+
+.featured-left h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.6;
+    color: #000;
+    margin-left: 100px;
+}
+
+.featured-right p {
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #000;
+}
+
+@media (max-width: 900px) {
+    .featured {
+    margin: 20px auto;
+    gap: 20px;
+    }
+
+    .featured-left h1 {
+    font-size: 1.5rem;
+    margin-left: 50px;
+    }
+}

@@ -1,0 +1,175 @@
+.ship-header-text {
+  margin: 40px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.text-left,
+.text-right {
+  width: 460px;
+  align-self: center;
+}
+
+.text-left h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #000;
+  margin-left: 100px;
+}
+
+.text-right p {
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #000;
+}
+
+.tips {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 100%;
+  margin: 20px auto;
+}
+
+.tips-image {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  max-height: 400px;
+  border-radius: 16px;
+}
+
+.tip {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 400px;
+  display: flex;
+  align-items: flex-end; /* ext at bottom */
+}
+
+.tip-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent black overlay */
+  z-index: 1;
+}
+
+.text-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  z-index: 2;
+  width: 90%;
+}
+
+.text-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.5em;
+}
+
+.text-content p {
+  font-size: 1em;
+  margin: 0;
+}
+
+.services {
+  width: 100%;
+  margin: 70px auto;
+}
+
+.tips {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  max-height: 400px;
+  border-radius: 16px;
+}
+
+.tip {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 400px;
+  display: flex;
+  align-items: flex-end; /* ext at bottom */
+  cursor: pointer;
+}
+
+.tip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.tip:hover .overlay {
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent black overlay */
+  z-index: 1;
+}
+
+.text-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  z-index: 2;
+  width: 90%;
+}
+
+.text-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.5em;
+}
+
+.text-content p {
+  font-size: 1em;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .ship-header-text {
+    margin: 30px auto;
+    gap: 20px;
+  }
+
+  .text-left h1 {
+    font-size: 1.5rem;
+    margin-left: 50px;
+  }
+  .text-content h3 {
+    font-size: 1em;
+  }
+
+  .text-content p {
+    font-size: 0.8rem;
+    margin: 0;
+  }
+}

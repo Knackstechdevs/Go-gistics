@@ -1,0 +1,63 @@
+.image-text {
+  margin: 70px auto;
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+}
+
+.image {
+  width: 50%;
+  overflow: hidden;
+}
+
+.image img {
+  border-radius: 16px;
+  width: 100%;
+}
+
+.text {
+  font-family: "Outfit", sans-serif;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.text p {
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #555;
+  padding-bottom: 10px;
+}
+
+.text h2 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding-bottom: 15px;
+}
+
+.text .features {
+  display: inline-flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .text p {
+    font-size: 0.7rem;
+  }
+
+  .text h1 {
+    font-size: 0.9rem;
+  }
+
+  .text h2 {
+    font-size: 0.8rem;
+    padding-bottom: 5px;
+  }
+
+  .text .features {
+    gap: 5px;
+    margin-top: 5px;
+  }
+}

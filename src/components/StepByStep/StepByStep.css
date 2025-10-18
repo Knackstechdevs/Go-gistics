@@ -1,0 +1,97 @@
+.step-by-step {
+    margin: 30px 0;
+    padding: 50px;
+    background-color: #121212;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.step-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.step-text h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.step-text p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #fff;
+}
+
+.step-text img {
+    width: 100%;
+    margin-top: 30px;
+    align-self: flex-end;
+}
+
+.step-by {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.steps {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.steps .icon {
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 8px;
+    background: rgba(255, 68, 0, 0.5);
+    transition: 0.3s ease;
+}
+
+.steps .icon:hover {
+    background: orangered;
+    cursor: pointer;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #121212;
+    padding: 20px;
+    border: 1px solid #fff;
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+.step:hover {
+    background: orangered;
+    columns: #fff;
+    scale: 1.05;
+    cursor: pointer;
+}
+
+.step h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.step p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #fff;
+}

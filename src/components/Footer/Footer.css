@@ -1,0 +1,157 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  margin: 0px 5%;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.footer-link {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  width: max-width(2vw, 150px);
+  height: auto;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.footer-link .footer-logo img {
+  width: 40px;
+  border-radius: 16px;
+}
+
+.footer-link .footer-logo h3 {
+  font-size: 1.5rem;
+}
+
+.footer-link h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.footer-link p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #666;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-link p:hover {
+  color: orangered;
+}
+
+.footer-links img {
+  width: 150px;
+  height: auto;
+  border-radius: 16px;
+}
+
+.footer hr {
+  height: 1px;
+  width: 100%;
+  outline: none;
+  border: none;
+  background-color: #666;
+}
+
+.footer-copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.footer-copyright p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #000;
+}
+
+.footer-copyright .footer-socials {
+  display: flex;
+  gap: 5px;
+}
+
+.footer-socials .icon {
+  color: #000;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  background-color: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer-socials .icon:hover {
+  background: orangered;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .footer-links {
+    margin-bottom: 20px;
+  }
+
+  .footer-link .footer-logo img {
+    width: 30px;
+    border-radius: 16px;
+  }
+
+  .footer-link .footer-logo h3 {
+    font-size: 1rem;
+  }
+
+  .footer-link h3 {
+    font-size: 0.8rem;
+  }
+
+  .footer-link p {
+    font-size: 0.7rem;
+  }
+
+  .footer-links img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .footer-copyright {
+    margin-top: 10px;
+  }
+
+  .footer-copyright p {
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: #000;
+  }
+
+  .footer-socials .icon {
+    color: #000;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    background-color: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  .footer-socials .icon:hover {
+    background: orangered;
+    color: #fff;
+  }
+}

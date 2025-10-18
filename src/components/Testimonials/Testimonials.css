@@ -1,0 +1,140 @@
+.testimonials {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #fff;
+  padding: 30px;
+}
+
+.testimonials-header-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: left;
+  color: #000;
+}
+
+.testimonials-icon {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  margin-right: 30px;
+}
+
+.testimonials-icon .icon {
+  width: 40px;
+  height: 40px;
+  background: orangered;
+  border-radius: 50%;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.testimonials-cards {
+  width: 100%;
+}
+
+.testimonials-cards-inner {
+  display: flex;
+  justify-content: center;
+}
+
+
+.testimonial-card {
+  width: 33.33%;
+  padding: 20px;
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  margin: 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.testimonial-card p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.testimonial-card h3 {
+  display: flex;
+  gap: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.testimony {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.testimony .icons {
+  display: flex;
+  gap: 10px;
+}
+
+.testimony-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.testimony img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.testimonial-card:hover {
+  background-color: orangered;
+}
+
+.testimonial-card:hover {
+  .icons {
+    color: #fff;
+  }
+}
+
+.testimonial-card:hover {
+  p {
+    color: #fff;
+  }
+}
+
+.testimonial-card:hover {
+  h3 {
+    color: #fff;
+  }
+}
+
+@media (max-width: 900px) {
+  .testimonials-header-text h2 {
+  font-size: 1rem;
+  }
+  .testimonial-card {
+  width: 33.33%;
+  padding: 10px;
+  margin: 10px;
+  }
+  .testimony-details h3 {
+    font-size: 1rem;
+  }
+  .testimony .icons {
+  gap: 10px;
+  }
+  .testimony-details .icons .icon {
+    width: max(2vw);
+  }
+  .testimony img {
+  width: 30px;
+  height: 30px;
+  }
+}

@@ -1,0 +1,28 @@
+.about {
+    margin: 70px 0px;
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+}
+
+.about h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.about p {
+    font-size: 1.1rem;
+    margin-top: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #555;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 900px) {
+    .about p span {
+        display: none;
+    }
+}
